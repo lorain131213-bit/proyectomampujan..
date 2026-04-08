@@ -1,0 +1,8 @@
+[
+  { "x": 60, "y": 315, "width": 40, "height": 35, "class": "to-page", "data": { "page": 2 } },
+  { "x": 60, "y": 360, "width": 40, "height": 35, "class": "to-page", "data": { "page": 4 } },
+  { "x": 60, "y": 405, "width": 40, "height": 35, "class": "to-page", "data": { "page": 7 } },
+  { "x": 60, "y": 445, "width": 40, "height": 35, "class": "to-page", "data": { "page": 10 } },
+  { "x": 60, "y": 490, "width": 40, "height": 35, "class": "to-page", "data": { "page": 13 } },
+  { "x": 60, "y": 530, "width": 40, "height": 35, "class": "to-page", "data": { "page": 16 } }
+]
